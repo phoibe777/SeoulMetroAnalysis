@@ -30,7 +30,7 @@ Python **3.10 이상**을 사용합니다. Windows의 VSCode 터미널(PowerShel
 
 ```powershell
 # 압축 해제한 프로젝트 폴더로 이동
-cd SeoulMetroAnalysis_2021147526
+cd SeoulMetroAnalysis
 
 # 필요한 라이브러리 설치 (첫 실행에만 필요)
 python -m pip install -r requirements.txt
