@@ -99,7 +99,7 @@ SeoulMetroAnalysis_2021147526/
 └── results/                        # 아래 파일은 main.py 재실행 시 생성
     ├── analysis_results.json       # 가설별 수치 결과
     ├── data_quality.json           # 원본 데이터 검증 결과
-    ├── 분석결과_보고서메모.md         # 보고서에 활용할 수치/해석/한계
+    ├── 분석결과.md                  # 분석결과
     ├── tables/
     │   ├── station_daily.csv       # 역-일자 단위로 병합한 지표
     │   ├── station_period_summary.csv
