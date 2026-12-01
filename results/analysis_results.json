@@ -1,0 +1,77 @@
+{
+  "calculation_notes": {
+    "time_morning": "07:00~09:00 (07-08, 08-09 두 컬럼 합계)",
+    "time_evening": "18:00~20:00 (18-19, 19-20 두 컬럼 합계)",
+    "weekday_definition": "월~금, 공휴일 별도 제외하지 않음",
+    "daily_morning_ratio": "해당일 출근시간 승하차 합계 / 해당일 전체 승하차 합계",
+    "morning_direction": "(출근시간 하차 - 승차) / (출근시간 하차 + 승차)",
+    "station_aggregation": "역별 일별 지표를 먼저 계산한 뒤 평일/주말 평균",
+    "test_unit": "역별 평균(273개 역), 날짜별 기록 전체를 독립 표본으로 취급하지 않음"
+  },
+  "h1": {
+    "station_count": 273,
+    "quintile_p90_p10_gap_percentage_points": [
+      9.0419,
+      7.1757,
+      8.6598,
+      8.4547,
+      10.0551
+    ],
+    "example_volume_match_tolerance_percent": 5.0,
+    "example_a": {
+      "호선": "3호선",
+      "역번호": 329,
+      "역명": "고속터미널",
+      "평일일평균승하차량": 95463.9,
+      "출근시간집중도": 0.078181,
+      "출근방향성지수": 0.24821
+    },
+    "example_b": {
+      "호선": "7호선",
+      "역번호": 2748,
+      "역명": "가산디지털단지",
+      "평일일평균승하차량": 96413.57,
+      "출근시간집중도": 0.249164,
+      "출근방향성지수": 0.786042
+    },
+    "example_morning_ratio_difference_percentage_points": 17.09830592632758
+  },
+  "h2": {
+    "weekday_alighting_dominant_stations": 108,
+    "weekday_boarding_dominant_stations": 165,
+    "example_a": {
+      "호선": "5호선",
+      "역번호": 2519,
+      "역명": "까치산",
+      "평일일평균승하차량": 57806.2,
+      "출근시간집중도": 0.20772,
+      "출근방향성지수": -0.783252
+    },
+    "example_b": {
+      "호선": "2호선",
+      "역번호": 201,
+      "역명": "시청",
+      "평일일평균승하차량": 58329.69,
+      "출근시간집중도": 0.231639,
+      "출근방향성지수": 0.891036
+    },
+    "example_direction_index_difference": 1.6742874625328916
+  },
+  "h3": {
+    "station_count": 273,
+    "weekday_mean_morning_ratio": 0.18207943451935674,
+    "weekend_mean_morning_ratio": 0.06684113706860244,
+    "mean_paired_difference_percentage_points": 11.523829745075428,
+    "median_paired_difference_percentage_points": 11.462905035627433,
+    "paired_difference_mean_95ci_pp": [
+      11.192405516557187,
+      11.855253973593669
+    ],
+    "stations_weekday_ratio_greater": 273,
+    "stations_direction_sign_changed": 23,
+    "wilcoxon_morning_statistic": 0.0,
+    "wilcoxon_morning_p_value": 1.5909646697973122e-46,
+    "wilcoxon_direction_statistic": 18225.0,
+    "wilcoxon_direction_p_value": 0.7157299982960144
+  }
+}

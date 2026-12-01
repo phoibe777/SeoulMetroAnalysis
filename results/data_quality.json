@@ -1,0 +1,12 @@
+{
+  "input_rows_including_empty": 199424,
+  "empty_rows_removed": 134,
+  "valid_rows": 199290,
+  "columns": 26,
+  "days": 365,
+  "first_day": "2025-01-01",
+  "last_day": "2025-12-31",
+  "line_station_ids": 273,
+  "station_ids_with_name_change": 3,
+  "duplicate_station_day_direction": 0
+}
