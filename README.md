@@ -89,7 +89,7 @@ python -m unittest test_project.py -v
 ## 5. 폴더와 출력 파일
 
 ```text
-SeoulMetroAnalysis_2021147526/
+SeoulMetroAnalysis/
 ├── main.py                         # 전체 분석 코드
 ├── test_project.py                 # 간단한 데이터·결과 검증 테스트
 ├── requirements.txt                # 필요한 외부 라이브러리
